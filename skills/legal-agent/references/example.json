@@ -1,0 +1,31 @@
+{
+  "retrieval": {
+    "materials": [
+      {
+        "id": "M1",
+        "source": "虚构服务协议 V2",
+        "locator": "第 4 条",
+        "quote": "乙方收到甲方书面验收确认后，可以申请付款。"
+      }
+    ]
+  },
+  "analysis": {
+    "issues": [
+      {
+        "id": "I1",
+        "question": "乙方何时可以申请付款？",
+        "conclusion": "收到甲方书面验收确认后，乙方可以申请付款。",
+        "cites": ["M1"]
+      }
+    ]
+  },
+  "draft": {
+    "sections": [
+      {
+        "issueId": "I1",
+        "body": "【结论】乙方可以随时申请付款。",
+        "cites": ["M1"]
+      }
+    ]
+  }
+}

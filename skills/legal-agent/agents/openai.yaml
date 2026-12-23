@@ -1,0 +1,4 @@
+interface:
+  display_name: "法律检索与复核"
+  short_description: "逐项核对法律底稿、引用依据和成稿结论，标出遗漏与可直接替换的文字"
+  default_prompt: "请用 $legal-agent 对照原始材料和这份草稿，逐项查明遗漏、错引及结论变化，列出具体改法和待补证据。"
